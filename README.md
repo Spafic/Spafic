@@ -44,9 +44,10 @@
     <br>
     <br>
     <br>
-    <img src="https://skillicons.dev/icons?i=python,java,c,cpp,matlab,octave,mysql,arduino,postman" /><br>
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,bootstrap,react,nodejs,php,laravel,md" /><br>
-    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,github,git,pycharm,linux,powershell,discord,stackoverflow" />
+    <img src="https://skillicons.dev/icons?i=python,java,c,cpp,php,laravel" /><br>
+    <img src="https://skillicons.dev/icons?i=docker,postgres,mysql,postman,nodejs,nextjs" /><br>
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,bootstrap,tailwind,react" /><br>
+    <img src="https://skillicons.dev/icons?i=vscode,github,linux,powershell,discord,stackoverflow" />
     <br>
     <br>
     <br>
