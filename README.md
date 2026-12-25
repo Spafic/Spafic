@@ -1,70 +1,25 @@
-<h1 align="center">
-     <img src="https://readme-typing-svg.demolab.com?font=Concert+One&size=36&duration=3000&pause=800&center=true&vCenter=true&random=false&width=435&lines=Hi+there+%F0%9F%91%8B;I'm+Omar+Mamon+!" />
-</h1>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/banner-phone-dark.svg"><source media="(max-width: 600px)" srcset="./assets/banner-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img src="./assets/banner.svg" alt="I like the hard part. Big ideas go in, fast products come out." width="100%"></picture>
 
-<h3 align="center">Engineering student with a fire for code, building and contributing to innovative projects.</h3>
-<br/>
+I'm **Omar Mamon**, a software engineer in Cairo. I build systems that stay fast as they grow.
 
-<div align="center">
- 
- 🔭 I’m currently learning at **Faculty Of Engineering Ain-Shams University**
- 
- 🌱 I’m currently learning **Python, Machine learning**
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/abilities-phone-dark.svg"><source media="(max-width: 600px)" srcset="./assets/abilities-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/abilities-dark.svg"><img src="./assets/abilities.svg" alt="What I can do. Make it fast: find where the time goes. Make it grow: for one user or a thousand. Keep it live: data as it happens. See inside: metrics, logs and traces. Add AI: matching and automation. Lock it down: sign-in and payments." width="100%"></picture>
 
- ⚡Fun fact **There are over 700 different programming languages in the world, that's more than the number of spoken languages in most countries!**
+<p>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,go,ts,js,rust,cpp,c,java,php,fastapi,django,flask&amp;theme=dark&amp;perline=6"><source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=py,go,ts,js,rust,cpp,c,java,php,fastapi,django,flask&amp;theme=light&amp;perline=6"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,go,ts,js,rust,cpp,c,java,php,fastapi,django,flask,nodejs,laravel&amp;theme=dark&amp;perline=14"><img src="https://skillicons.dev/icons?i=py,go,ts,js,rust,cpp,c,java,php,fastapi,django,flask,nodejs,laravel&amp;theme=light&amp;perline=14" alt="Python, Go, TypeScript, JavaScript, Rust, C++, C, Java, PHP, FastAPI, Django, Flask, Node.js and Laravel"></picture>
+</p>
 
- </div>
- 
-<div align="center"> 
-  <a href="mailto:omar.mamon203@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/omar-mamon-42643226b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://www.coursera.org/user/b971fb109f66721fa282cf4b688b9ad0" target="_blank">
-    <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=Coursera&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/OmarMamon" target="_blank">
-    <img src="https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://www.codewars.com/users/Omar%20Mamon" target="_blank">
-    <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=Codewars&logoColor=white" target="_blank" />
-  </a>
-  
-</div>
+<p>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,laravel,react,nextjs,redux,tailwind,html,css,electron,tauri,postgres,mysql&amp;theme=dark&amp;perline=6"><source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=nodejs,laravel,react,nextjs,redux,tailwind,html,css,electron,tauri,postgres,mysql&amp;theme=light&amp;perline=6"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,electron,tauri,postgres,mysql,redis,mongodb,rabbitmq,docker&amp;theme=dark&amp;perline=14"><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,electron,tauri,postgres,mysql,redis,mongodb,rabbitmq,docker&amp;theme=light&amp;perline=14" alt="React, Next.js, Redux, Tailwind CSS, HTML, CSS, Electron, Tauri, PostgreSQL, MySQL, Redis, MongoDB, RabbitMQ and Docker"></picture>
+</p>
 
- <hr/>
- 
-<h2 align="center">⚒️ Skills ⚒️</h2>
+<p>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis,mongodb,rabbitmq,docker,linux,git,github,githubactions,aws,gcp,firebase,sklearn&amp;theme=dark&amp;perline=6"><source media="(max-width: 600px)" srcset="https://skillicons.dev/icons?i=redis,mongodb,rabbitmq,docker,linux,git,github,githubactions,aws,gcp,firebase,sklearn&amp;theme=light&amp;perline=6"><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,git,github,githubactions,aws,gcp,firebase,sklearn&amp;theme=dark&amp;perline=14"><img src="https://skillicons.dev/icons?i=linux,git,github,githubactions,aws,gcp,firebase,sklearn&amp;theme=light&amp;perline=14" alt="Linux, Git, GitHub, GitHub Actions, AWS, Google Cloud, Firebase and scikit-learn"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/opentelemetry.svg"><img src="./assets/opentelemetry-light.svg" alt="OpenTelemetry" title="OpenTelemetry" height="48"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/openobserve.svg"><img src="./assets/openobserve-light.svg" alt="OpenObserve" title="OpenObserve" height="48"></picture>
+</p>
 
-<br/>
-<div align="center">
-    <img align='right' src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXpjc2xrd3JhYW1ieW4xdm80YnViMWEwOGEyNzRuejNqZXVxazFjbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/eRTV1ajRifLUGFh084/giphy.webp" width="300">
-    <br>
-    <br>
-    <br>
-    <img src="https://skillicons.dev/icons?i=python,java,c,cpp,matlab,octave,mysql,arduino,postman" /><br>
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,bootstrap,react,nodejs,php,laravel,md" /><br>
-    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,github,git,pycharm,linux,powershell,discord,stackoverflow" />
-    <br>
-    <br>
-    <br>
-    <br>
-</div>
-
-<br/>
-<hr/>
-
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<div align="center">
-  <img height="200" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=Spafic&count_private=true&theme=holi-theme&border_radius=10" alt="streak stats"/>
-<br/>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="150" align="center" src="https://github-readme-stats.vercel.app/api?username=Spafic&theme=holi&border_radius=10" />
-  </a>
-  <a href="https://github.com/anuraghazra/convoychat">
-    <img height="150" align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Spafic&layout=compact&langs_count=6&card_width=250&theme=holi&border_radius=10&count_private=true" />
-  </a>
-</div>
+<p>
+<a href="https://omarmamon.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2460f0?style=for-the-badge" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/omar-mamon-42643226b"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:omar.mamon203@gmail.com"><img src="https://img.shields.io/badge/Email-4c5a75?style=for-the-badge" alt="Email"></a>
+</p>
